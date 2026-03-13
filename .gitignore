@@ -1,0 +1,11 @@
+# Node / React
+node_modules/
+build/
+dist/
+.env
+
+# Java / Spring Boot
+target/
+.gradle/
+.build/
+*.class
