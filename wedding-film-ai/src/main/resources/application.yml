@@ -31,6 +31,3 @@ error:
       AppUserEmailUnique: APP_USER_EMAIL_UNIQUE
 springdoc:
   pathsToMatch: /, /api/**
-gemini:
-  api:
-    key: AIzaSyBQHjNADN6D5AvRT79WMPhDhKx7Bf8Xvnk
